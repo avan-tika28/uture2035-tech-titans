@@ -1,0 +1,11 @@
+THE REALITY REPORT — SPECIAL DIGITAL EDITION 2035
+
+Our submission is an interactive story exploring three possible futures for human perception in an AI-shaped world. Its central question is: when AI can create convincing images, voices and experiences, how will people know what is real?
+
+The experience presents three scenarios. In the desirable future, AI-supported verification helps people trace the origin of media while human judgment remains central. In the cautionary future, synthetic media spreads distrust and weakens shared reality. In the middle-ground future, verification tools become part of daily life, but people must still compare sources, consider context and take responsibility for what they believe and share.
+
+Visitors choose how to respond to dilemmas in each scenario and receive a short consequence that shows why their decisions matter. The website uses visual storytelling, interactive choices, optional browser narration and simple sound effects to make the topic accessible.
+
+The scenarios are fictional and are not predictions or reports of actual events in 2035.
+
+AI tools used: ChatGPT was used to help develop the concept, storyline, website structure and code; an AI image-generation tool was used to create the futuristic city artwork. Add any other tools actually used for editing, hosting or design before submission.
